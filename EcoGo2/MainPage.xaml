@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EcoGo2.MainPage"
+             BackgroundColor="White">
+
+    <StackLayout VerticalOptions="CenterAndExpand" HorizontalOptions="CenterAndExpand" Padding="20">
+
+        <!-- Title -->
+        <Label Text="EcoGo"
+               FontSize="90"
+               FontAttributes="Bold"
+               TextColor="Green"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+
+        <!-- Subtitle -->
+        <Label Text="Go Green."
+               FontSize="25"
+               TextColor="Green"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+
+        <!-- Spacer -->
+        <StackLayout VerticalOptions="EndAndExpand" HorizontalOptions="FillAndExpand">
+            <Label Text="" HeightRequest="300" />
+        </StackLayout>
+
+        <!-- Buttons -->
+        <StackLayout Orientation="Horizontal" HorizontalOptions="Center" VerticalOptions="End" Spacing="10">
+            <Button Text="Sign In" Clicked="OnSignInClicked" />
+            <Button Text="Sign Up" Clicked="OnSignUpClicked" />
+         </StackLayout>
+
+        <Button Text="Continue as Guest" Clicked="OnGuestClicked" HorizontalOptions="Center" VerticalOptions="End" Margin="0,10,0,0" />
+
+    </StackLayout>
+</ContentPage>

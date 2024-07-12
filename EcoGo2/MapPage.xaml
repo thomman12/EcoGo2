@@ -1,0 +1,29 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EcoGo2.MapPage"
+             xmlns:d="http://schemas.microsoft.com/dotnet/2021/maui/design"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+    <Grid>
+
+        <!-- WebView to display OpenStreetMap -->
+        <WebView x:Name="MapWebView"
+         Source="https://www.openstreetmap.org/export/embed.html?bbox=-0.1826%2C52.1799%2C0.1677%2C52.2404&amp;layer=mapnik"
+         VerticalOptions="FillAndExpand"
+         HorizontalOptions="FillAndExpand" />
+        <!-- Search Bar -->
+        <Grid VerticalOptions="Start" Padding="10" BackgroundColor="Transparent">
+            <Frame BackgroundColor="White"
+                   CornerRadius="10"
+                   HorizontalOptions="FillAndExpand"
+                   HasShadow="True"
+                   Padding="5">
+                <SearchBar x:Name="SearchBar" 
+                           Placeholder="Search for a location" 
+                           SearchButtonPressed="OnSearchButtonPressed"
+                           BackgroundColor="Transparent"
+                           HorizontalOptions="FillAndExpand" />
+            </Frame>
+        </Grid>
+    </Grid>
+</ContentPage>
